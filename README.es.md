@@ -4,7 +4,7 @@
 
 **Encuentra tres pequeños espíritus, toma prestada la luz lunar y lleva a todos a casa.** Ghostkeeper Maze 3D es un laberinto de Halloween en primera persona creado para [Crazy 3D](https://crazy3d.org/). Explora pasillos de piedra, reúne tres espíritus de farol y una llave de latón, y abre la puerta lunar. Doce noches y un reto diario te esperan con mapa y guía amistoso.
 
-**[Jugar ahora](https://halloween-haunted-maze.crazy3d.org/)** · [Colección de Halloween](https://github.com/AshinTop/halloween-games) · [Guía de integración](EMBEDDING.md) · [Notas de diseño](DESIGN.md)
+**[Jugar ahora](https://crazy3d.org/halloween-haunted-maze)** · [Colección de Halloween](https://github.com/AshinTop/halloween-games) · [Guía de integración](EMBEDDING.md) · [Notas de diseño](DESIGN.md)
 
 **Idiomas de la documentación:** English, 简体中文, Español, Português (Brasil), 日本語. **Interfaz del juego:** solo inglés y chino simplificado. Los otros idiomas del README no implican una traducción de los menús del juego.
 
@@ -72,6 +72,8 @@ Interfaz real capturada en un iframe compacto del navegador. Ilustra la distribu
 
 ## Añádelo a tu sitio
 
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-haunted-maze). Para incrustar el juego, utiliza la URL directa `https://halloween-haunted-maze.crazy3d.org/`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+
 ```html
 <iframe src="https://halloween-haunted-maze.crazy3d.org/"
   title="Ghostkeeper Maze 3D"
@@ -101,10 +103,10 @@ El código del juego no necesita cuentas, API remotas, SDK publicitarios ni una 
 
 ## Más aventuras a la luz de la luna 🍬
 
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-3d) — Lights Out espacial con faroles enlazados.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Puzles deslizantes con Moon Glides.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas reflejados hasta casa.
-- [Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-rhythm-parade) — Tres canciones originales y cuatro carriles.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [Código](https://github.com/AshinTop/halloween-3d) — Lights Out espacial con faroles enlazados.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Puzles deslizantes con Moon Glides.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [Código](https://github.com/AshinTop/halloween-mirror-hearts) — Guía a dos fantasmas reflejados hasta casa.
+- [Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade) · [Código](https://github.com/AshinTop/halloween-rhythm-parade) — Tres canciones originales y cuatro carriles.
 
 ## Créditos y apoyo
 

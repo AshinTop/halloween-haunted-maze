@@ -4,7 +4,7 @@
 
 **Find three little spirits, borrow some moonlight, and bring everybody home.** Ghostkeeper Maze 3D is a first-person Halloween maze game created for [Crazy 3D](https://crazy3d.org/). Explore stone corridors, gather three pumpkin lantern spirits and a brass key, then open the moon gate. Twelve nights and a daily maze offer quiet exploration with a map and a friendly ghost guide.
 
-**[Play online](https://halloween-haunted-maze.crazy3d.org/)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
+**[Play online](https://crazy3d.org/halloween-haunted-maze)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
 
 **Document languages:** English, 简体中文, Español, Português (Brasil), 日本語. **Game interface:** English and Simplified Chinese only; the other README languages do not add in-game translations.
 
@@ -72,6 +72,8 @@ Actual game interface in a compact browser iframe. This illustrates the layout; 
 
 ## Embed it on your site
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-haunted-maze). For embedding, use the direct game URL `https://halloween-haunted-maze.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-haunted-maze.crazy3d.org/"
   title="Ghostkeeper Maze 3D"
@@ -101,10 +103,10 @@ The game source does not require an account, remote API, advertising SDK, or ext
 
 ## More moonlit adventures 🍬
 
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-3d) — Spatial Lights Out with linked lanterns.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Bring two mirrored ghosts home together.
-- [Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-rhythm-parade) — Three original songs, four rhythm lanes.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [Source](https://github.com/AshinTop/halloween-3d) — Spatial Lights Out with linked lanterns.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [Source](https://github.com/AshinTop/halloween-mirror-hearts) — Bring two mirrored ghosts home together.
+- [Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade) · [Source](https://github.com/AshinTop/halloween-rhythm-parade) — Three original songs, four rhythm lanes.
 
 ## Credits and a little support
 

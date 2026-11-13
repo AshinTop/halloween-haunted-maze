@@ -4,7 +4,7 @@
 
 **小さな精霊を 3 匹見つけ、月明かりを借りて、みんなで家に帰ろう。** Ghostkeeper Maze 3D は [Crazy 3D](https://crazy3d.org/) のために作られた一人称視点のハロウィン迷路です。石の廊下を歩き、かぼちゃランタンの精霊と真鍮の鍵を集め、月の門を開きます。12 の夜と毎日の迷路を、地図や親切なおばけの案内でゆっくり探索できます。
 
-**[今すぐ遊ぶ](https://halloween-haunted-maze.crazy3d.org/)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
+**[今すぐ遊ぶ](https://crazy3d.org/halloween-haunted-maze)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
 
 **README の言語：** English、简体中文、Español、Português (Brasil)、日本語。**ゲーム内の表示は英語と簡体字中国語のみ**です。日本語などの README があっても、ゲームのメニューがその言語に対応しているわけではありません。
 
@@ -72,6 +72,8 @@
 
 ## 自分のサイトに埋め込む
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-haunted-maze)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-haunted-maze.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-haunted-maze.crazy3d.org/"
   title="Ghostkeeper Maze 3D"
@@ -101,10 +103,10 @@ npm test
 
 ## 月明かりの下でもうひと遊び 🍬
 
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-3d) — 連動するランタンの立体 Lights Out.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く二人のおばけを家へ.
-- [Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-rhythm-parade) — オリジナル曲 3 曲と 4 レーンのリズムゲーム.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [ソース](https://github.com/AshinTop/halloween-3d) — 連動するランタンの立体 Lights Out.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [ソース](https://github.com/AshinTop/halloween-mirror-hearts) — 鏡のように動く二人のおばけを家へ.
+- [Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade) · [ソース](https://github.com/AshinTop/halloween-rhythm-parade) — オリジナル曲 3 曲と 4 レーンのリズムゲーム.
 
 ## 制作クレジットと応援
 

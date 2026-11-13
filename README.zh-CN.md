@@ -4,7 +4,7 @@
 
 **找到三只小精灵，借一点月光，把大家带回家。** Ghostkeeper Maze 3D 是为 [Crazy 3D](https://crazy3d.org/) 创作的第一人称万圣节迷宫游戏。在石墙走廊中探索，收集三只南瓜灯精灵和一把黄铜钥匙，再从月亮门离开。十二个夜晚和每日迷宫都可以慢慢走，地图与友善的幽灵向导会陪着你。
 
-**[在线试玩](https://halloween-haunted-maze.crazy3d.org/)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
+**[在线试玩](https://crazy3d.org/halloween-haunted-maze)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
 
 **文档语言：** English、简体中文、Español、Português (Brasil)、日本語。**游戏界面目前仅支持英语和简体中文**；西班牙语、葡萄牙语和日语版本为完整说明文档，并非已实现的界面翻译。
 
@@ -72,6 +72,8 @@
 
 ## 嵌入你的站点
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-haunted-maze)。嵌入时使用游戏直连地址 `https://halloween-haunted-maze.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-haunted-maze.crazy3d.org/"
   title="Ghostkeeper Maze 3D"
@@ -101,10 +103,10 @@ npm test
 
 ## 下一段月光小冒险 🍬
 
-- [Ghost Lanterns 3D](https://halloween-3d.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-3d) — 带灵魂联动的 3D 熄灯谜题.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
-- [Moonlit Mirrors](https://halloween-mirror-hearts.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 让镜像移动的双幽灵一起到家.
-- [Midnight Rhythm Parade](https://halloween-rhythm-parade.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-rhythm-parade) — 三首原创乐曲、四条节奏轨道.
+- [Ghost Lanterns 3D](https://crazy3d.org/halloween-3d) · [源码](https://github.com/AshinTop/halloween-3d) — 带灵魂联动的 3D 熄灯谜题.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
+- [Moonlit Mirrors](https://crazy3d.org/halloween-mirror-hearts) · [源码](https://github.com/AshinTop/halloween-mirror-hearts) — 让镜像移动的双幽灵一起到家.
+- [Midnight Rhythm Parade](https://crazy3d.org/halloween-rhythm-parade) · [源码](https://github.com/AshinTop/halloween-rhythm-parade) — 三首原创乐曲、四条节奏轨道.
 
 ## 制作说明与支持
 
