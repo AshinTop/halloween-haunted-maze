@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-haunted-maze)
-- Iframe source / iframe 地址: `https://halloween-haunted-maze.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-haunted-maze/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -14,7 +14,7 @@ Primary integration: `crazy3d.org`. Its current game-player component uses a des
 
 ```html
 <iframe
-  src="https://halloween-haunted-maze.crazy3d.org/"
+  src="https://crazy3d.org/embed/halloween-haunted-maze/"
   title="Ghostkeeper Maze 3D"
   width="960"
   height="540"

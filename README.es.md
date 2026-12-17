@@ -50,7 +50,7 @@ El minimapa revela los pasillos cercanos. Abrir el atlas registra **una ayuda** 
 
 Las ayudas no impiden terminar. Las marcas priorizan menos ayudas y después menos pasos. Un atajo asistido no sustituye una marca anterior sin ayuda. Se guardan las noches completadas y preferencias, pero no posiciones inacabadas.
 
-Comparte desde la [noche 1](https://halloween-haunted-maze.crazy3d.org/#night=1) hasta la 12, o una [fecha diaria exacta](https://halloween-haunted-maze.crazy3d.org/#daily=2026-10-31). La generación diaria usa UTC y conserva la fecha elegida.
+Comparte desde la [noche 1](https://crazy3d.org/embed/halloween-haunted-maze/#night=1) hasta la 12, o una [fecha diaria exacta](https://crazy3d.org/embed/halloween-haunted-maze/#daily=2026-10-31). La generación diaria usa UTC y conserva la fecha elegida.
 
 ## Preguntas frecuentes
 
@@ -68,14 +68,14 @@ Comparte desde la [noche 1](https://halloween-haunted-maze.crazy3d.org/#night=1)
 
 Interfaz real capturada en un iframe compacto del navegador. Ilustra la distribución de los controles; no es una prueba de rendimiento en un teléfono físico.
 
-[Ver la introducción de 24 segundos](https://halloween-haunted-maze.crazy3d.org/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
+[Ver la introducción de 24 segundos](https://crazy3d.org/embed/halloween-haunted-maze/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
 
 ## Añádelo a tu sitio
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-haunted-maze). Para incrustar el juego, utiliza la URL directa `https://halloween-haunted-maze.crazy3d.org/`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-haunted-maze). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-haunted-maze/`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-haunted-maze.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-haunted-maze/"
   title="Ghostkeeper Maze 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

@@ -50,7 +50,7 @@ The small map reveals nearby corridors as you explore. Opening the full atlas re
 
 Help never blocks completion. Best records prefer fewer help uses first, then fewer steps. An assisted shortcut therefore cannot overwrite an existing unassisted record. Completed-night records and preferences are saved locally; unfinished positions are not restored.
 
-Share [night 1](https://halloween-haunted-maze.crazy3d.org/#night=1) through night 12, or an [exact daily date](https://halloween-haunted-maze.crazy3d.org/#daily=2026-10-31). Daily generation uses UTC and preserves the chosen date.
+Share [night 1](https://crazy3d.org/embed/halloween-haunted-maze/#night=1) through night 12, or an [exact daily date](https://crazy3d.org/embed/halloween-haunted-maze/#daily=2026-10-31). Daily generation uses UTC and preserves the chosen date.
 
 ## FAQ
 
@@ -68,14 +68,14 @@ Share [night 1](https://halloween-haunted-maze.crazy3d.org/#night=1) through nig
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-haunted-maze.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-haunted-maze/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-haunted-maze). For embedding, use the direct game URL `https://halloween-haunted-maze.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-haunted-maze). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-haunted-maze/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-haunted-maze.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-haunted-maze/"
   title="Ghostkeeper Maze 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

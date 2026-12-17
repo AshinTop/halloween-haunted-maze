@@ -50,7 +50,7 @@
 
 帮助不会阻止通关。最佳纪录优先比较帮助次数，再比较步数，因此一次借助提示的捷径不会覆盖已有的无帮助纪录。通关记录和偏好保存在本地，未完成的位置不会恢复。
 
-可以分享[第 1 夜](https://halloween-haunted-maze.crazy3d.org/#night=1) 至第 12 夜，或[指定日期的每日迷宫](https://halloween-haunted-maze.crazy3d.org/#daily=2026-10-31)。每日生成使用 UTC，日期链接会保留所选那一天。
+可以分享[第 1 夜](https://crazy3d.org/embed/halloween-haunted-maze/#night=1) 至第 12 夜，或[指定日期的每日迷宫](https://crazy3d.org/embed/halloween-haunted-maze/#daily=2026-10-31)。每日生成使用 UTC，日期链接会保留所选那一天。
 
 ## 常见问题
 
@@ -68,14 +68,14 @@
 
 截图来自真实浏览器中的紧凑 iframe，用于说明布局，不代表实体手机性能测试。
 
-[观看 24 秒介绍视频](https://halloween-haunted-maze.crazy3d.org/intro.html) · [下载带字幕 MP4](docs/media/intro.mp4)。视频无声，由实际游戏截图编排而成，并非连续操作录像。截图和视频记录的是拍摄时的界面，可能早于后续视觉细节更新。
+[观看 24 秒介绍视频](https://crazy3d.org/embed/halloween-haunted-maze/intro.html) · [下载带字幕 MP4](docs/media/intro.mp4)。视频无声，由实际游戏截图编排而成，并非连续操作录像。截图和视频记录的是拍摄时的界面，可能早于后续视觉细节更新。
 
 ## 嵌入你的站点
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-haunted-maze)。嵌入时使用游戏直连地址 `https://halloween-haunted-maze.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-haunted-maze)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-haunted-maze/`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-haunted-maze.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-haunted-maze/"
   title="Ghostkeeper Maze 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
