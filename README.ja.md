@@ -50,7 +50,7 @@
 
 手助けを使ってもクリアできます。記録はまず手助けの少なさ、次に歩数で比較します。そのため、案内付きの短い道が、以前の手助けなしの記録を上書きすることはありません。クリア記録と設定を保存しますが、途中の位置は復元しません。
 
-[夜 1](https://halloween-haunted-maze.crazy3d.org/#night=1) から夜 12、または[日付を決めたデイリー](https://halloween-haunted-maze.crazy3d.org/#daily=2026-10-31) を共有できます。デイリーは UTC 基準で、リンクは選んだ日付を保ちます。
+[夜 1](https://crazy3d.org/embed/halloween-haunted-maze/#night=1) から夜 12、または[日付を決めたデイリー](https://crazy3d.org/embed/halloween-haunted-maze/#daily=2026-10-31) を共有できます。デイリーは UTC 基準で、リンクは選んだ日付を保ちます。
 
 ## よくある質問
 
@@ -68,14 +68,14 @@
 
 実際のブラウザーで、小さな iframe 内の画面を撮影しています。画面構成を示す画像であり、実機スマートフォンの性能テストではありません。
 
-[24 秒の紹介動画を見る](https://halloween-haunted-maze.crazy3d.org/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
+[24 秒の紹介動画を見る](https://crazy3d.org/embed/halloween-haunted-maze/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
 
 ## 自分のサイトに埋め込む
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-haunted-maze)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-haunted-maze.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-haunted-maze)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-haunted-maze/` を使用してください。
 
 ```html
-<iframe src="https://halloween-haunted-maze.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-haunted-maze/"
   title="Ghostkeeper Maze 3D"
   style="display:block;width:100%;height:540px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
